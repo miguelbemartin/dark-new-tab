@@ -1,0 +1,17 @@
+{
+  "name": "Dark New Tab",
+  "icons": {
+    "16": "darknewtab16.png",
+    "48": "darknewtab48.png",
+    "128": "darknewtab128.png"
+  },
+  "description": "A minimalistic extension that simplifies the new tab with a simple dark background.",
+  "version": "1.0",
+  "incognito": "split",
+  "chrome_url_overrides": {
+    "newtab": "darknewtab.html"
+  },
+  "manifest_version": 3,
+  "author": "Miguel Martín",
+  "homepage_url": "https://github.com/miguelbemartin/chrome-extension-dark-new-tab"
+}
